@@ -1,0 +1,10 @@
+bin/
+obj/
+release/
+icons/
+dock-config.json
+*.user
+*.suo
+.vs/
+.DS_Store
+Thumbs.db
